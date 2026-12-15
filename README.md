@@ -19,29 +19,7 @@ The React ToDo App is a simple and responsive task management application develo
 - CSS3
 - Vite
 
-## Getting Started
 
-### 1. Clone the Repository
-```bash
-git clone <your-repository-url>
-```
-
-### 2. Navigate to the Project Folder
-```bash
-cd todo-app
-```
-
-### 3. Install Dependencies
-```bash
-npm install
-```
-
-### 4. Run the Application
-```bash
-npm run dev
-```
-
-Open the local URL displayed in your terminal to use the application.
 
 ## How to Use
 1. Enter a task in the input field.
